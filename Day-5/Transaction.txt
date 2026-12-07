@@ -1,0 +1,5 @@
+Default Balance: 1000
+Deposite | Amount: 2000.00 | Balance: 3000.00 | Time: 2026-12-07T16:51:40+05:30
+Withdrawal | Amount: 200.00 | Balance: 2800.00 | Time: 2026-12-07T16:51:51+05:30
+Withdrawal | Amount: 4.00 | Balance: 2796.00 | Time: 2026-12-07T16:53:13+05:30
+Default Balance: 2796
