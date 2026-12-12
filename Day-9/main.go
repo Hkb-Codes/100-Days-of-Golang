@@ -5,8 +5,8 @@ import (
 	"fmt"
 	"os"
 
-	"example.com/note-app/Day-9/note"
-	"example.com/note-app/Day-9/todo"
+	"example.com/note-app/note"
+	"example.com/note-app/todo"
 )
 
 func getInputs(prompt string) string {
